@@ -24,7 +24,15 @@ spec:
       # Réplicas toujours sur des nœuds différents (un nœud k3s par hôte Proxmox) : la perte d'un hôte ne coupe pas l'API.
       # Aucun traitement en tâche de fond ne doit tourner en double : la file de commandes du serveur Minecraft
       # est réservée ligne par ligne en base (voir services/serverQueueService.ts).
+      # Prod : un exemplaire sur ANAKIN (zone « lab », LAB = onduleur 2) et un ailleurs, pour survivre à une coupure
       topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: homelab/zone
+          whenUnsatisfiable: DoNotSchedule
+          nodeTaintsPolicy: Honor
+          labelSelector:
+            matchLabels:
+              app: valoria-backend
         - maxSkew: 1
           topologyKey: kubernetes.io/hostname
           whenUnsatisfiable: DoNotSchedule
