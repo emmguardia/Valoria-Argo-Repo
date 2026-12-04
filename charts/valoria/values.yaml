@@ -24,7 +24,7 @@ imagePullSecrets:
   - name: ghcr-secret
 
 frontend:
-  image: ghcr.io/emmguardia/valoria-front@sha256:15f65b17eb209aa3250932caa8b098928f3945fea6acee6b680ad8d3a7294a48
+  image: ghcr.io/emmguardia/valoria-front@sha256:54aa9a1c5c930f1d9f240c90e772ddfc5c33964ececee62404187b02ee67d508
   imagePullPolicy: IfNotPresent
   replicas: 2
   serviceType: ClusterIP
@@ -44,7 +44,7 @@ frontend:
     memoryTarget: 80
 
 backend:
-  image: ghcr.io/emmguardia/valoria-back@sha256:218952f7ce26f7b45b3c4454dc8d4a81ee10c6f2b3bbdf47c086afa0d4a39d4c
+  image: ghcr.io/emmguardia/valoria-back@sha256:e835b5a4a826758b3c9e5426ab038e1b735e579e2b98c263921c69be9208fd30
   imagePullPolicy: IfNotPresent
   # 2 réplicas sur 2 nœuds différents (topologySpreadConstraints + PodDisruptionBudget)
   replicas: 2
