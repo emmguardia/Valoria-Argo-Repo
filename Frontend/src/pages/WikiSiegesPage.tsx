@@ -9,7 +9,7 @@ const SECTIONS = [
     icon: Flag,
     title: '1. La bannière, le cœur de ta base',
     content:
-      "Avant de claim, le chef ou un officier pose la bannière de la faction (/banniere). Son chunk devient le premier claim, et les 3×3 chunks autour forment le cœur : aucune autre faction ne peut les claim.\n\nLa bannière et le bloc qui la porte sont incassables. Le bloc dessous ne peut pas être un coffre ou un autre stockage.",
+      "Avant de claim, le chef ou un officier pose la bannière de la faction (/banniere). Son chunk devient le premier claim, et les 3×3 chunks autour forment le cœur : aucune autre faction ne peut les claim. Le /f home se place tout seul à la bannière, gratuitement.\n\nLa bannière et le bloc qui la porte sont incassables pour les autres. Si le chef ou un officier la casse pour déménager, son chunk n'est plus claim et le /f home disparaît. Le bloc dessous ne peut pas être un coffre ou un autre stockage.",
   },
   {
     icon: Gem,
@@ -27,13 +27,13 @@ const SECTIONS = [
     icon: CalendarClock,
     title: '4. Déclarer un siège',
     content:
-      "Le chef ou un officier ouvre /siege, choisit la faction, le jour et l'heure (au moins 24 h à l'avance), puis les alliés qui participent. La déclaration coûte des pièces d'or et tout le serveur est prévenu, en jeu et sur le Discord.\n\nImpossible d'assiéger une faction de sa nation, une faction trop petite ou trop récente, ou une faction beaucoup plus petite que la tienne (sauf si elle est mieux classée). Deux sièges par semaine au maximum.\n\nChaque camp peut ajouter une autre faction de sa nation en renfort avec /siege renfort. Les joueurs qui rejoignent une faction après la déclaration ne combattent pas.",
+      "Le chef ou un officier ouvre /siege, choisit la faction, le jour et l'heure (au moins 24 h à l'avance), puis les alliés qui participent. La déclaration coûte des pièces d'or et tout le serveur est prévenu, en jeu et sur le Discord.\n\nImpossible d'assiéger une faction de sa nation, une faction trop récente, ou une faction beaucoup plus petite que la tienne (sauf si elle est mieux classée). Même un joueur seul peut être assiégé. Une faction neuve est protégée selon sa taille : 1 h à 1 membre (qui doit avoir joué 1 h), 5 h à 2, 24 h à 3, 3 jours à partir de 4.\n\nDeux sièges par semaine au maximum.\n\nChaque camp peut ajouter une autre faction de sa nation en renfort avec /siege renfort. Les joueurs qui rejoignent une faction après la déclaration ne combattent pas.",
   },
   {
     icon: Swords,
     title: '5. Le jour du siège (2 h)',
     content:
-      "Un cercle rouge de particules entoure la bannière de la faction assiégée. Les attaquants gagnent s'ils restent dans ce cercle, sans défenseur dedans, assez longtemps (la barre en haut de l'écran montre la capture). Un défenseur dans le cercle bloque la capture ; un cercle vide la fait redescendre.\n\nPendant le siège, les attaquants posent de la TNT chez la cible et l'obsidienne cède à la 4e explosion. Seuls les participants se battent dans la zone. Un défenseur mort revient à son /f home, un attaquant au spawn.\n\nSi la bannière tient jusqu'au bout, la défense gagne.",
+      "Un cercle rouge de particules entoure la bannière de la faction assiégée. Les attaquants gagnent s'ils restent dans ce cercle, sans défenseur dedans, assez longtemps (la barre en haut de l'écran montre la capture). Un défenseur dans le cercle bloque la capture ; un cercle vide la fait redescendre.\n\nPendant le siège, les attaquants posent de la TNT chez la cible et l'obsidienne cède à la 4e explosion. Seuls les participants se battent dans la zone. Les morts des deux camps réapparaissent au spawn et reviennent à pied : plus de téléportation dans la base assiégée après une mort.\n\nSi la bannière tient jusqu'au bout, la défense gagne.",
   },
   {
     icon: Coins,
