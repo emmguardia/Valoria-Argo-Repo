@@ -39,7 +39,7 @@ const SECTIONS = [
     icon: Coins,
     title: '6. Après une victoire : rançon ou pillage',
     content:
-      "La base vaincue est gelée : ses membres ne cassent, ne posent et n'ouvrent plus rien chez eux.\n\nLe chef ou un officier vaincu a 10 minutes pour proposer une rançon (/siege rancon <montant>), et peut monter son offre. L'attaquant accepte (il prend l'argent, pas de pillage) ou refuse.\n\nSans rançon acceptée : 2 h de pillage. Les attaquants cassent, posent et ouvrent tout dans les terres de la cible, Trésor compris. Seule la bannière reste intouchable.",
+      "La base vaincue est gelée : ses membres ne cassent, ne posent et n'ouvrent plus rien chez eux.\n\nLe chef ou un officier vaincu a 10 minutes pour proposer une rançon (/siege rancon <montant>), et peut monter son offre. L'attaquant accepte (il prend l'argent, pas de pillage) ou refuse.\n\nSans rançon acceptée : un pillage aussi long que le siège (25 min à 1 h 30). Les attaquants cassent, posent et ouvrent tout dans les terres de la cible, Trésor compris. Seule la bannière reste intouchable.",
   },
   {
     icon: Trophy,
