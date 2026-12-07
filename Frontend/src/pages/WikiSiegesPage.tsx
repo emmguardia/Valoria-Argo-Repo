@@ -45,7 +45,7 @@ const SECTIONS = [
     icon: Trophy,
     title: '7. Points et protection',
     content:
-      "Victoire et défense réussie rapportent des points de saison. Les kills, les blocs et les coffres cassés en rapportent aussi aux deux camps, même en cas d'échec.\n\nAprès un siège, la faction visée est protégée : une semaine après une défaite, deux jours après avoir repoussé l'attaque. La dernière semaine de la saison est la semaine des sièges : plus de limite et des points doublés.",
+      "Victoire et défense réussie rapportent des points de saison. La faction vaincue en défense en perd 50, sans descendre sous 0. Les kills, les blocs et les coffres cassés en rapportent aussi aux deux camps, même en cas d'échec.\n\nAprès un siège, la faction visée est protégée : une semaine après une défaite, deux jours après avoir repoussé l'attaque. La dernière semaine de la saison est la semaine des sièges : plus de limite et des points doublés.",
   },
   {
     icon: ShieldAlert,
