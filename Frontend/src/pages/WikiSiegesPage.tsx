@@ -27,7 +27,7 @@ const SECTIONS = [
     icon: CalendarClock,
     title: '4. Déclarer un siège',
     content:
-      "Le chef ou un officier ouvre /siege, choisit la faction, les joueurs qui participent, puis le jour et l'heure (au moins 24 h à l'avance). La déclaration coûte 10 000 po par attaquant et tout le serveur est prévenu, en jeu et sur le Discord.\n\nL'attaque aligne au maximum autant de joueurs que la faction visée a de membres, plus 1 (plus 2 à partir de 5 membres), alliés compris. Si vous êtes plus nombreux, la faction apparaît en orange : clique sur la tête des joueurs qui ne participeront pas. La défense, elle, se bat sans alliés.\n\nUn absent ? Le chef ou un officier le remplace avec /siege joueurs, jusqu'à 1 h avant. Les joueurs et les alliés arrivés après la déclaration ne participent pas.\n\nImpossible d'assiéger une faction de sa nation ou une faction trop récente. Même un joueur seul peut être assiégé. Une faction neuve est protégée selon sa taille : 1 h à 1 membre (qui doit avoir joué 1 h), 5 h à 2, 24 h à 3, 3 jours à partir de 4.\n\nDeux sièges par semaine au maximum.",
+      "Le chef ou un officier ouvre /siege, choisit la faction, les joueurs qui participent, puis le jour et l'heure (au moins 24 h à l'avance). Tout le serveur est prévenu, en jeu et sur le Discord.\n\nLa déclaration coûte 10 000 po par attaquant. Ce prix change selon la cible : une faction qui perd des sièges en défense coûte de plus en plus cher à assiéger (jusqu'à 40 000 po), une faction qui en gagne coûte moins cher (jusqu'à 5 000 po).\n\nL'attaque aligne au maximum autant de joueurs que la faction visée a de membres, plus 1 (plus 2 à partir de 5 membres), alliés compris. Si vous êtes plus nombreux, la faction apparaît en orange : clique sur la tête des joueurs qui ne participeront pas. La défense, elle, se bat sans alliés.\n\nUn absent ? Le chef ou un officier le remplace avec /siege joueurs, jusqu'à 1 h avant. Les joueurs et les alliés arrivés après la déclaration ne participent pas.\n\nImpossible d'assiéger une faction de sa nation ou une faction trop récente. Même un joueur seul peut être assiégé. Une faction neuve est protégée selon sa taille : 1 h à 1 membre (qui doit avoir joué 1 h), 5 h à 2, 24 h à 3, 3 jours à partir de 4.\n\nDeux sièges par semaine au maximum.",
   },
   {
     icon: Swords,
@@ -39,7 +39,7 @@ const SECTIONS = [
     icon: Coins,
     title: '6. Après une victoire : rançon ou pillage',
     content:
-      "La base vaincue est gelée : ses membres ne cassent, ne posent et n'ouvrent plus rien chez eux.\n\nLe chef ou un officier vaincu a 10 minutes pour proposer une rançon (/siege rancon <montant>), et peut monter son offre. L'attaquant accepte (il prend l'argent, pas de pillage) ou refuse.\n\nSans rançon acceptée : un pillage aussi long que le siège (25 min à 1 h 30). Les attaquants cassent, posent et ouvrent tout dans les terres de la cible, Trésor compris. Seule la bannière reste intouchable.",
+      "La base vaincue est gelée : ses membres ne cassent, ne posent et n'ouvrent plus rien chez eux.\n\nLe chef ou un officier vaincu a 10 minutes pour proposer une rançon (/siege rancon <montant>), et peut monter son offre. L'attaquant accepte (il prend l'argent, pas de pillage) ou refuse.\n\nSans rançon acceptée : un pillage aussi long que le siège (25 min à 1 h 30). Les attaquants cassent, posent et ouvrent tout dans les terres de la cible, Trésor compris. La bannière reste intouchable, et le Trésor s'ouvre mais ne se casse pas.",
   },
   {
     icon: Trophy,
