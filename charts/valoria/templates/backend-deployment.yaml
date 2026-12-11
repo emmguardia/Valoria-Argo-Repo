@@ -39,6 +39,9 @@ spec:
         - maxSkew: 1
           topologyKey: kubernetes.io/hostname
           whenUnsatisfiable: DoNotSchedule
+          # idem : sans ça, un ancien pod resté sur ANAKIN bloque le nouveau (rollout coincé le 11/12/2026)
+          matchLabelKeys:
+            - pod-template-hash
           labelSelector:
             matchLabels:
               app: valoria-backend
