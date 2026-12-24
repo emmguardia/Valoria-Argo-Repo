@@ -2,7 +2,7 @@ import { BookOpen, Compass, Map, Terminal } from 'lucide-react';
 import { DISCORD_URL, MC_VERSION, SERVER_IP } from '../site';
 import type { Categorie } from './types';
 
-const I = '/images/wiki/';
+const I = '/images/wiki-2/';
 
 export const DEBUTER: Categorie = {
   id: 'debuter',

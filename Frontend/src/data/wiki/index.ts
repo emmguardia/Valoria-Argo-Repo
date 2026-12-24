@@ -5,6 +5,7 @@ import { PROGRESSER } from './progresser';
 import type { Article, Categorie } from './types';
 
 // Les chiffres viennent de la configuration du serveur (dépôt Valoria_serveur) : les mettre à jour ici quand elle change.
+// Photos : le site les garde un an en cache. Pour en remplacer une, renommer le fichier, ou le dossier wiki-2 si beaucoup changent.
 export const CATEGORIES: Categorie[] = [DEBUTER, GUERRE, PROGRESSER, AVENTURE];
 
 export const POPULAIRES = ['debuter', 'factions', 'sieges', 'nuit-du-roi', 'engins', 'metiers', 'armures', 'commandes'];

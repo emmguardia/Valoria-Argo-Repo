@@ -2,7 +2,7 @@ import { Bomb, Castle, Crown, Flag, Gem, Hammer, Users } from 'lucide-react';
 import { CRAFTS } from './genere';
 import type { Categorie } from './types';
 
-const I = '/images/wiki/';
+const I = '/images/wiki-2/';
 
 export const GUERRE: Categorie = {
   id: 'guerre',

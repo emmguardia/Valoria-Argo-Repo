@@ -13,10 +13,10 @@ export default function WikiPage() {
         description="Le wiki de Valoria : débuter, factions, nations, sièges, engins, métiers, rangs, armures, events, caisses et toutes les commandes, en images."
         keywords="wiki, Valoria, Minecraft, guide, faction, siège, nations, métiers, commandes"
         url="/wiki"
-        image="/images/wiki/spawn-haut2.webp"
+        image="/images/wiki-2/spawn-haut2.webp"
       />
       <section className="relative isolate z-10">
-        <img src="/images/wiki/spawn-haut2.webp" alt="" className="absolute inset-0 -z-20 h-full w-full object-cover" />
+        <img src="/images/wiki-2/spawn-haut2.webp" alt="" className="absolute inset-0 -z-20 h-full w-full object-cover" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-b from-nuit-900/60 via-nuit-900/75 to-nuit-900" />
         <div className="mx-auto max-w-3xl px-4 pt-14 pb-12 text-center sm:pt-20">
           <p className="kicker">Documentation</p>
