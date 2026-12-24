@@ -2,7 +2,7 @@ import { CalendarCheck, Coins, Pickaxe, Shield, ShoppingBag, TrendingUp } from '
 import { CAISSES } from './caisses';
 import type { Categorie, Craft, ObjetId } from './types';
 
-const I = '/images/wiki-2/';
+const I = '/images/wiki-photos/';
 const O = `${I}objets/`;
 
 const armure = (F: ObjetId, image: string): Craft[] => [
