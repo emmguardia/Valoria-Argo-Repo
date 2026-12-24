@@ -12,6 +12,13 @@ const armure = (F: ObjetId, image: string): Craft[] => [
   { nom: 'Bottes', motif: ['F F', 'F F', '   '], cles: { F }, resultat: { image } },
 ];
 
+const VIDE: Craft['motif'] = ['   ', '   ', '   '];
+const ARMES: Craft[] = [
+  { nom: 'Sabre du Samouraï', motif: VIDE, cles: {}, resultat: { id: 'sabreSamourai' }, note: 'Recette à venir.' },
+  { nom: 'Épée du Chevalier', motif: VIDE, cles: {}, resultat: { id: 'epeeChevalier' }, note: 'Recette à venir.' },
+  { nom: 'Lame du Souverain', motif: VIDE, cles: {}, resultat: { id: 'lameSouverain' }, note: 'Recette à venir.' },
+];
+
 export const PROGRESSER: Categorie = {
   id: 'progresser',
   titre: 'Progresser',
@@ -127,16 +134,35 @@ export const PROGRESSER: Categorie = {
     {
       slug: 'armures',
       titre: 'Les armures',
-      resume: 'Quatre armures en 3D, leur bonus et leur fabrication.',
+      resume: 'Quatre armures et trois armes en 3D : leurs effets et leur fabrication.',
       icone: Shield,
-      image: `${I}armures.webp`,
+      image: `${I}armures-2.webp`,
       blocs: [
         { t: 'texte', texte: "Elles protègent autant que la netherite. Le bonus s'active **seulement avec les 4 pièces**." },
         { t: 'cartes', portrait: true, items: [
-          { titre: 'Paladin', image: `${I}armure-paladin.webp`, texte: '**-10 %** de dégâts subis' },
-          { titre: 'Samouraï', image: `${I}armure-samourai.webp`, texte: '**+10 %** de dégâts, coups et tirs' },
-          { titre: 'Chevalier', image: `${I}armure-chevalier.webp`, texte: '**+2 cœurs**' },
-          { titre: 'Souverain', image: `${I}armure-souverain.webp`, texte: '**+10 %** de dégâts et **+2 cœurs**' },
+          { titre: 'Paladin', image: `${I}armure-paladin-2.webp`, texte: '**-10 %** de dégâts subis' },
+          { titre: 'Samouraï', image: `${I}armure-samourai-2.webp`, texte: '**+10 %** de dégâts, coups et tirs' },
+          { titre: 'Chevalier', image: `${I}armure-chevalier-2.webp`, texte: '**+2 cœurs**' },
+          { titre: 'Souverain', image: `${I}armure-souverain-2.webp`, texte: '**+10 %** de dégâts et **+2 cœurs**' },
+        ] },
+        { t: 'titre', texte: 'Les armes' },
+        { t: 'cartes', items: [
+          { titre: 'Sabre du Samouraï', icone: true, image: `${O}sabre_samourai.webp`, texte: "Frappe aussi fort qu'une épée en netherite, mais **25 % plus vite**." },
+          { titre: 'Épée du Chevalier', icone: true, image: `${O}epee_chevalier.webp`, texte: "**Plus de dégâts** qu'une épée en netherite, à la même vitesse." },
+          { titre: 'Lame du Souverain', icone: true, image: `${O}lame_souverain.webp`, texte: "Les dégâts d'une épée en netherite, plus le **feu démoniaque**." },
+        ] },
+        { t: 'tableau', entetes: ['Arme', 'Dégâts', 'Coups par seconde', 'Effet'], lignes: [
+          ['Épée en netherite', '8', '1,6', '—'],
+          ['Sabre du Samouraï', '8', '**2**', '—'],
+          ['Épée du Chevalier', '**10**', '1,6', '—'],
+          ['Lame du Souverain', '8', '1,6', '**Feu démoniaque**'],
+        ] },
+        { t: 'titre', texte: 'Le feu démoniaque' },
+        { t: 'image', src: `${I}feu-demoniaque.webp`, legende: "Un Chevalier touché par la Lame du Souverain." },
+        { t: 'liste', items: [
+          "Un coup de la Lame du Souverain entoure la cible d'une aura rouge pendant **5 secondes**.",
+          "Elle fait perdre un demi-cœur par seconde. Un nouveau coup relance les 5 secondes.",
+          "**Rien ne l'arrête** : ni l'eau, ni le lait, ni une potion de résistance au feu, même bue avant. Se déconnecter la met seulement en pause.",
         ] },
         { t: 'titre', texte: 'Les fragments' },
         { t: 'texte', texte: 'Une armure complète demande **24 fragments** de son type et **une Visière creuse**, pour le casque.' },
@@ -149,8 +175,9 @@ export const PROGRESSER: Categorie = {
         ] },
         { t: 'texte', texte: 'On en trouve à la [Nuit du Roi](/wiki/nuit-du-roi) (8 fragments au plus par joueur et par ouverture) et dans les [caisses](/wiki/caisses) du dragon, royale et de la boutique.' },
         { t: 'titre', texte: 'La fabrication' },
+        { t: 'crafts', items: ARMES },
         { t: 'texte', texte: "Les formes sont celles des armures normales. Exemple avec le Souverain ; pour une autre armure, prends ses fragments à la place." },
-        { t: 'crafts', items: armure('fragmentSouverain', `${I}armure-souverain.webp`) },
+        { t: 'crafts', items: armure('fragmentSouverain', `${I}armure-souverain-2.webp`) },
       ],
     },
     {
