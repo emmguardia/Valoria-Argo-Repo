@@ -72,6 +72,7 @@ export const OBJETS = {
   fragmentChevalier: { nom: 'Fragment du Chevalier', src: objets('fragment_chevalier') },
   fragmentPaladin: { nom: 'Fragment du Paladin', src: objets('fragment_paladin') },
   visiere: { nom: 'Visière creuse', src: objets('masque_azteque') },
+  sceptre: { nom: 'Sceptre brisé', src: objets('sceptre_brise') },
   sabreSamourai: { nom: 'Sabre du Samouraï', src: objets('sabre_samourai') },
   epeeChevalier: { nom: 'Épée du Chevalier', src: objets('epee_chevalier') },
   lameSouverain: { nom: 'Lame du Souverain', src: objets('lame_souverain') },

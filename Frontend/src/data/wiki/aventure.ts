@@ -86,7 +86,7 @@ export const AVENTURE: Categorie = {
           ['3e', "15 000 pièces d'or"],
           ['Au moins 3 % des dégâts', "5 000 pièces d'or"],
         ] },
-        { t: 'texte', texte: "Les coffres et les créatures donnent des [fragments d'armure](/wiki/armures) (8 au plus par joueur) et des [reliques](/wiki/tresor). Le Linceul et le Sceptre brisé auront leur propre usage plus tard : garde-les." },
+        { t: 'texte', texte: "Les coffres et les créatures donnent des [fragments d'armure](/wiki/armures) (8 au plus par joueur) et des [reliques](/wiki/tresor). Le Sceptre brisé sert à fabriquer les [trois armes](/wiki/armures) ; le Linceul aura son usage plus tard : garde-le." },
         { t: 'cartes', items: [
           { titre: 'Calice du banquet', icone: true, image: `${O}vase_ceremoniel.webp`, texte: '2 points par jour au Trésor' },
           { titre: 'Marotte du fou', icone: true, image: `${O}statuette_jaguar.webp`, texte: '3 points par jour' },

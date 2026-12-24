@@ -12,11 +12,11 @@ const armure = (F: ObjetId, image: string): Craft[] => [
   { nom: 'Bottes', motif: ['F F', 'F F', '   '], cles: { F }, resultat: { image } },
 ];
 
-const VIDE: Craft['motif'] = ['   ', '   ', '   '];
+const EPEE: Craft['motif'] = [' F ', ' F ', ' S '];
 const ARMES: Craft[] = [
-  { nom: 'Sabre du Samouraï', motif: VIDE, cles: {}, resultat: { id: 'sabreSamourai' }, note: 'Recette à venir.' },
-  { nom: 'Épée du Chevalier', motif: VIDE, cles: {}, resultat: { id: 'epeeChevalier' }, note: 'Recette à venir.' },
-  { nom: 'Lame du Souverain', motif: VIDE, cles: {}, resultat: { id: 'lameSouverain' }, note: 'Recette à venir.' },
+  { nom: 'Sabre du Samouraï', motif: EPEE, cles: { F: 'fragmentSamourai', S: 'sceptre' }, resultat: { id: 'sabreSamourai' } },
+  { nom: 'Épée du Chevalier', motif: EPEE, cles: { F: 'fragmentChevalier', S: 'sceptre' }, resultat: { id: 'epeeChevalier' } },
+  { nom: 'Lame du Souverain', motif: EPEE, cles: { F: 'fragmentSouverain', S: 'sceptre' }, resultat: { id: 'lameSouverain' } },
 ];
 
 export const PROGRESSER: Categorie = {
@@ -175,8 +175,9 @@ export const PROGRESSER: Categorie = {
         ] },
         { t: 'texte', texte: 'On en trouve à la [Nuit du Roi](/wiki/nuit-du-roi) (8 fragments au plus par joueur et par ouverture) et dans les [caisses](/wiki/caisses) du dragon, royale et de la boutique.' },
         { t: 'titre', texte: 'La fabrication' },
+        { t: 'texte', texte: "**Les armes** : la forme d'une épée, avec 2 fragments et le **Sceptre brisé** à la place du bâton. Le sceptre va au joueur qui fait le plus de dégâts au Roi pendant la [Nuit du Roi](/wiki/nuit-du-roi)." },
         { t: 'crafts', items: ARMES },
-        { t: 'texte', texte: "Les formes sont celles des armures normales. Exemple avec le Souverain ; pour une autre armure, prends ses fragments à la place." },
+        { t: 'texte', texte: "**Les armures** : les formes sont celles des armures normales. Exemple avec le Souverain ; pour une autre armure, prends ses fragments à la place." },
         { t: 'crafts', items: armure('fragmentSouverain', `${I}armure-souverain-2.webp`) },
       ],
     },
