@@ -13,7 +13,7 @@ export const GUERRE: Categorie = {
       titre: 'Factions',
       resume: 'Créer sa faction, prendre des terres, garder son power.',
       icone: Users,
-      image: `${I}cour.webp`,
+      image: `${I}chateau-haut.webp`,
       blocs: [
         { t: 'titre', texte: 'Créer ou rejoindre' },
         { t: 'texte', texte: "`/f create` coûte **10 000 pièces d'or**. Un livre s'ouvre : tu choisis ta [nation](/wiki/nations), et ce choix est définitif. Pour rejoindre une faction qui t'a invité : `/f join <faction>`, c'est gratuit." },
@@ -31,6 +31,7 @@ export const GUERRE: Categorie = {
           { titre: 'Pose ton Trésor', texte: "`/tresor`, à moins de 8 blocs de la bannière : il rapporte des [points chaque jour](/wiki/tresor)." },
         ] },
         { t: 'info', genre: 'astuce', texte: "Les 3 × 3 chunks autour de ta bannière forment le **cœur** : aucune autre faction ne peut les prendre, même si tu manques de power." },
+        { t: 'image', src: `${I}cour.webp`, legende: 'La cour d\'une base bien rangée : la bannière au centre, les murs tout autour.' },
         { t: 'titre', texte: 'Le power' },
         { t: 'texte', texte: 'Le power décide combien de terres tu gardes : **1 terre par point**.' },
         { t: 'liste', items: [
@@ -102,9 +103,9 @@ export const GUERRE: Categorie = {
         { t: 'info', genre: 'attention', texte: "Les canons à TNT n'abîment plus les terres des factions, même pendant un siège. À leur place, il y a les [engins de siège](/wiki/engins)." },
         { t: 'titre', texte: 'Trouver une base' },
         { t: 'texte', texte: "Le **détecteur** se vend au `/shop` (Divers). Clic droit : le pourcentage monte quand tu approches du coffre le plus proche, et il te dit s'il est au-dessus ou en dessous de toi." },
-        { t: 'tableau', entetes: ['Détecteur', 'Portée', 'Utilisations', 'Prix'], lignes: [
-          ['Basique', '16 blocs', '100', "5 000 pièces d'or"],
-          ['Avancé', '32 blocs', '250', "20 000 pièces d'or"],
+        { t: 'cartes', items: [
+          { titre: 'Détecteur basique', icone: true, image: `${I}objets/detecteur_basique.webp`, texte: "Cherche à **16 blocs**. 5 000 pièces d'or.", detail: '100 utilisations.' },
+          { titre: 'Détecteur avancé', icone: true, image: `${I}objets/detecteur_avance.webp`, texte: "Cherche à **32 blocs**. 20 000 pièces d'or.", detail: '250 utilisations.' },
         ] },
         { t: 'texte', texte: 'Le métier de chasseur en offre un aux niveaux 10 et 30.' },
         { t: 'titre', texte: 'Se protéger' },
