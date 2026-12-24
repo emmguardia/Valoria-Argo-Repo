@@ -162,7 +162,7 @@ export const PROGRESSER: Categorie = {
         { t: 'liste', items: [
           "Un coup de la Lame du Souverain entoure la cible d'une aura rouge pendant **5 secondes**.",
           "Elle fait perdre un demi-cœur par seconde. Un nouveau coup relance les 5 secondes.",
-          "**Rien ne l'arrête** : ni l'eau, ni le lait, ni une potion de résistance au feu, même bue avant. Se déconnecter la met seulement en pause.",
+          "**Rien ne l'arrête** : ni l'eau, ni le lait, ni une potion de résistance au feu, même bue avant. Et te déconnecter **te tue**, comme dans tout [combat](/wiki/combat).",
         ] },
         { t: 'titre', texte: 'Les fragments' },
         { t: 'texte', texte: 'Une armure complète demande **24 fragments** de son type et **une Visière creuse**, pour le casque.' },
