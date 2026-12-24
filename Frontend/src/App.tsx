@@ -9,8 +9,7 @@ const BoutiquePage = lazy(() => import('./pages/BoutiquePage'));
 const VotesPage = lazy(() => import('./pages/VotesPage'));
 const ClassementPage = lazy(() => import('./pages/ClassementPage'));
 const WikiPage = lazy(() => import('./pages/WikiPage'));
-const WikiSiegesPage = lazy(() => import('./pages/WikiSiegesPage'));
-const WikiNationsPage = lazy(() => import('./pages/WikiNationsPage'));
+const WikiArticlePage = lazy(() => import('./pages/WikiArticlePage'));
 const ConnexionPage = lazy(() => import('./pages/ConnexionPage'));
 const ProfilePage = lazy(() => import('./pages/ProfilePage'));
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
@@ -99,8 +98,7 @@ function App() {
               <Route path="/votes" element={<VotesPage />} />
               <Route path="/classement" element={<ClassementPage />} />
               <Route path="/wiki" element={<WikiPage />} />
-              <Route path="/wiki/sieges" element={<WikiSiegesPage />} />
-              <Route path="/wiki/nations" element={<WikiNationsPage />} />
+              <Route path="/wiki/:slug" element={<WikiArticlePage />} />
               <Route path="/connexion" element={<ConnexionPage />} />
               {/* Ancienne page des Écus (et retours Stripe d'avant) : tout est sur la boutique */}
               <Route path="/ecus" element={<EcusRedirect />} />

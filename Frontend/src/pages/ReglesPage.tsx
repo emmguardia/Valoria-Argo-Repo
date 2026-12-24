@@ -75,7 +75,7 @@ export default function ReglesPage() {
                 <h2 className="text-2xl font-bold text-gray-900">Raids et sièges</h2>
               </div>
               <ul className="space-y-3 valoria-text-muted list-disc list-inside">
-                <li>Raids et pillages font partie du jeu. Hors siège, on raide avec des creepers et des canons à TNT tirés de l'extérieur. Pendant un siège, les attaquants posent de la TNT chez la cible.</li>
+                <li>Raids et pillages font partie du jeu. Hors siège, on raide à la dynamite : les canons à TNT n'abîment pas les claims. Pendant un siège, les attaquants amènent leurs engins (catapulte, bélier, baliste) et posent de la TNT chez la cible.</li>
                 <li>Une base hors de tes terres n'est pas protégée : elle peut être pillée à toute heure.</li>
                 <li>Le serveur gère seul ce qui est permis (claims, sièges, alliances) : tout ce que le jeu autorise est autorisé, sauf avec un bug.</li>
               </ul>
