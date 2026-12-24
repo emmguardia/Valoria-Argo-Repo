@@ -1,7 +1,7 @@
 import { CalendarDays, Moon, PawPrint } from 'lucide-react';
 import type { Categorie } from './types';
 
-const I = '/images/wiki-2/';
+const I = '/images/wiki-photos/';
 const O = `${I}objets/`;
 
 export const AVENTURE: Categorie = {

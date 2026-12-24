@@ -45,8 +45,8 @@ export interface Categorie {
   articles: Article[];
 }
 
-const blocs = (id: string) => `/images/wiki-2/blocs/${id}.png`;
-const objets = (id: string) => `/images/wiki-2/objets/${id}.webp`;
+const blocs = (id: string) => `/images/wiki-photos/blocs/${id}.png`;
+const objets = (id: string) => `/images/wiki-photos/objets/${id}.webp`;
 
 /** Objets des grilles de craft : nom affiché et icône. */
 export const OBJETS = {

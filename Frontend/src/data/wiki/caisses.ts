@@ -1,7 +1,7 @@
 import { LOTS } from './genere';
 import type { Bloc } from './types';
 
-const I = '/images/wiki-2/';
+const I = '/images/wiki-photos/';
 const lots = (id: string): Bloc => ({ t: 'tableau', entetes: ['Lot', 'Chance'], lignes: LOTS[id] });
 
 export const CAISSES: Bloc[] = [
