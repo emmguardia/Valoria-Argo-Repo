@@ -58,9 +58,24 @@ data:
         # La page elle-même est toujours revalidée : après un déploiement, le navigateur charge les nouveaux fichiers
         location / {
             expires epoch;
-            try_files $uri $uri/ /index.html;
+            if ($request_uri ~ ^(/.+)/$) {
+                return 301 https://$host$1;
+            }
+            try_files $uri $uri/index.html =404;
         }
 
-        error_page 404 /index.html;
+        location = / {
+            expires epoch;
+            try_files /index.html =404;
+        }
+
+        # Compte, administration et ancienne adresse /ecus (le site redirige) : noindex.
+        location ~ ^/(ecus|connexion|profile|verifier-email|admin)(/|$) {
+            expires epoch;
+            try_files /private.html =404;
+        }
+
+        # Page inconnue : le site s'affiche, avec un vrai statut 404.
+        error_page 404 /404.html;
         error_page 405 =200 /index.html;
     }
