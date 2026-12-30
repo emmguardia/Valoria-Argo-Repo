@@ -12,7 +12,7 @@ export default function ConnexionPage() {
   if (isLoggedIn) {
     return (
       <div className="min-h-screen bg-[#fefce8]">
-        <SEO title="Mon compte" description="Gère ton compte Valoria et tes Écus." url="/connexion" />
+        <SEO noindex title="Mon compte" description="Gère ton compte Valoria et tes Écus." url="/connexion" />
         <section className="relative py-20 bg-gradient-to-b from-[#1e3a5f] to-[#152a45] border-b border-[#f59e0b]/20">
           <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <p className="uppercase tracking-[0.35em] text-xs text-[#fbbf24]/90 font-medium">Compte</p>
@@ -63,7 +63,7 @@ export default function ConnexionPage() {
 
   return (
     <div className="min-h-screen bg-[#fefce8]">
-      <SEO
+      <SEO noindex
         title={isLogin ? 'Connexion' : 'Inscription'}
         description={isLogin ? 'Connecte-toi pour accéder à ton profil et tes Écus.' : 'Crée un compte pour lier ton pseudo Minecraft et gérer tes achats.'}
         url="/connexion"

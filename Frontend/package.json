@@ -10,9 +10,9 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
-    "build:analyze": "vite build && node scripts/analyze-bundle.mjs",
-    "build:budget": "vite build && node scripts/check-bundle-budget.mjs",
+    "build": "vite build && node scripts/prerender-head.mjs",
+    "build:analyze": "vite build && node scripts/prerender-head.mjs && node scripts/analyze-bundle.mjs",
+    "build:budget": "vite build && node scripts/prerender-head.mjs && node scripts/check-bundle-budget.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit -p tsconfig.app.json"

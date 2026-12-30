@@ -5,7 +5,7 @@ import SEO from '../components/SEO';
 export default function NotFoundPage() {
   return (
     <div className="min-h-screen bg-[#0a0908] flex flex-col items-center justify-center px-4">
-      <SEO title="Page introuvable" description="La page que tu cherches n'existe pas." />
+      <SEO noindex title="Page introuvable" description="La page que tu cherches n'existe pas." />
       <div className="grain-overlay" aria-hidden="true" />
       <div className="relative text-center max-w-lg">
         <p className="text-[var(--gold)]/80 text-6xl sm:text-8xl font-bold mb-4">

@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 
 interface SEOProps {
@@ -6,6 +7,8 @@ interface SEOProps {
   keywords?: string;
   url?: string;
   image?: string;
+  /** Pages de compte et page introuvable : hors de Google. */
+  noindex?: boolean;
 }
 
 const SITE_URL = 'https://valoria.zenixweb.fr';
@@ -13,7 +16,7 @@ const DEFAULT_IMAGE = '/images/icon.png';
 const ORG_NAME = 'Valoria Realm';
 const TWITTER_SITE = '@valoriarealm';
 
-export default function SEO({ title, description, keywords, url, image = DEFAULT_IMAGE }: SEOProps) {
+export default function SEO({ title, description, keywords, url, image = DEFAULT_IMAGE, noindex = false }: SEOProps) {
   const fullTitle = title.includes('Valoria') ? title : `${title} | Valoria Realm`;
   const fullUrl = url ? `${SITE_URL}${url}` : SITE_URL;
   const fullImage = image.startsWith('http') ? image : `${SITE_URL}${image}`;
@@ -33,13 +36,20 @@ export default function SEO({ title, description, keywords, url, image = DEFAULT
     inLanguage: 'fr-FR',
   };
 
+  // Les balises écrites au build (scripts/prerender-head.mjs) servent au premier
+  // chargement. Dès que ce composant pose les siennes, on les retire, sinon la
+  // page en porte deux jeux. Le titre reste, pour les pages sans ce composant.
+  useEffect(() => {
+    document.querySelectorAll('[data-seo-static]:not(title)').forEach((tag) => tag.remove());
+  }, []);
+
   return (
     <Helmet>
       <title>{fullTitle}</title>
       <meta name="description" content={description} />
       {keywords && <meta name="keywords" content={keywords} />}
-      <meta name="robots" content="index,follow,max-image-preview:large" />
-      <link rel="canonical" href={fullUrl} />
+      <meta name="robots" content={noindex ? 'noindex,nofollow' : 'index,follow,max-image-preview:large'} />
+      {!noindex && <link rel="canonical" href={fullUrl} />}
 
       {/* Open Graph */}
       <meta property="og:type" content="website" />

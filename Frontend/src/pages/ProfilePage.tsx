@@ -56,7 +56,7 @@ export default function ProfilePage() {
 
   return (
     <div className="min-h-screen bg-[#fefce8]">
-      <SEO title="Mon profil" description="Gère tes informations personnelles et consulte ton historique d'achats." url="/profile" />
+      <SEO noindex title="Mon profil" description="Gère tes informations personnelles et consulte ton historique d'achats." url="/profile" />
       <section className="relative py-20 bg-gradient-to-b from-[#1e3a5f] to-[#152a45] border-b border-[#f59e0b]/20">
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="uppercase tracking-[0.35em] text-xs text-[#fbbf24]/90 font-medium">Compte</p>

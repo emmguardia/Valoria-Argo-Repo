@@ -36,7 +36,7 @@ export default function VerifierEmailPage() {
   const Icon = state.tone === 'ok' ? CheckCircle2 : state.tone === 'error' ? AlertCircle : Loader2;
   return (
     <div className="valoria-page-shell">
-      <SEO title="Confirmer mon e-mail" description="Confirmation de l'adresse e-mail de ton compte Valoria." url="/verifier-email" />
+      <SEO noindex title="Confirmer mon e-mail" description="Confirmation de l'adresse e-mail de ton compte Valoria." url="/verifier-email" />
       <section className="valoria-page-section">
         <div className="max-w-xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="valoria-card p-8 text-center">

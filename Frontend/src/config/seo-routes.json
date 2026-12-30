@@ -1,0 +1,43 @@
+{
+  "siteUrl": "https://valoria.zenixweb.fr",
+  "siteName": "Valoria Realm",
+  "ogImage": "https://valoria.zenixweb.fr/images/icon.png",
+  "routes": {
+    "/": {
+      "title": "Valoria — Serveur Minecraft faction médiéval",
+      "description": "Serveur Minecraft faction médiéval {MC_VERSION}. Rejoins l'une des neuf nations, maîtrise tes métiers, forge ton armure et défends ton coffre."
+    },
+    "/rejoindre": {
+      "title": "Rejoindre | Valoria Realm",
+      "description": "Rejoindre Valoria : Minecraft Java {MC_VERSION}, adresse {SERVER_IP}."
+    },
+    "/wiki": {
+      "title": "Wiki | Valoria Realm",
+      "description": "Le wiki de Valoria : débuter, factions, nations, sièges, engins, métiers, rangs, armures, events, caisses et toutes les commandes, en images."
+    },
+    "/boutique": {
+      "title": "Boutique | Valoria Realm",
+      "description": "Boutique Valoria : grades, cosmétiques, kits et avantages. Achète avec des Écus, livrés directement en jeu."
+    },
+    "/classement": {
+      "title": "Classement | Valoria Realm",
+      "description": "Classements PvP Valoria : top joueurs et factions. Cash prizes mensuels."
+    },
+    "/votes": {
+      "title": "Vote | Valoria Realm",
+      "description": "Vote pour Valoria : une récompense en jeu par vote et une place au classement du mois."
+    },
+    "/regles": {
+      "title": "Règles | Valoria Realm",
+      "description": "Règles du serveur Valoria : respect, triche, multi-comptes, PvP, raids et sièges, et le barème des sanctions."
+    },
+    "/mentions-legales": {
+      "title": "Mentions Légales | Valoria Realm",
+      "description": "Mentions légales du site Valoria Realm. Informations légales et conditions d'utilisation."
+    },
+    "/cgv": {
+      "title": "Conditions Générales de Vente | Valoria Realm",
+      "description": "CGV Valoria Realm : vente des Écus et des produits de la boutique, livraison, droit de rétractation."
+    }
+  }
+}
